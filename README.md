@@ -40,7 +40,7 @@ The project follows an end-to-end data analytics workflow using Python, MySQL an
 ## Power BI Dashboard
 
 ### Page 1: Retail Sales Overview
-![Retail Sales Overview](Dashboard-Screenshots/Page1-Retail-Sales-Overview.png)
+![Retail Sales Overview](Dashboard-Screenshots/RS%20SCREENSHOT%201.png)
 
 ### Page 2: Product & Customer Analysis
 ![Product and Customer Analysis](Dashboard-Screenshots/Page2-Product-Customer-Analysis.png)
